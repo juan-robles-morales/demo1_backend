@@ -13,8 +13,6 @@ public record UsuarioResponseDTO(
 
         String correo,
 
-        String password_hash,
-
         List<ReservaResponseDTO> reservas
 ) {
 }
