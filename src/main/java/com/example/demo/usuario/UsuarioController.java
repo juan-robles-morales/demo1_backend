@@ -11,7 +11,7 @@ import java.util.List;
 @RestController
 @RequestMapping("api/v1/usuarios")
 @RequiredArgsConstructor
-public class Controller {
+public class UsuarioController {
     private final UsuarioService usuarioService;
 
     @GetMapping
