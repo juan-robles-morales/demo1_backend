@@ -4,8 +4,6 @@ import com.example.demo.reserva.dto.ReservaRequestDTO;
 import com.example.demo.reserva.dto.ReservaResponseDTO;
 import com.example.demo.sala.Sala;
 import com.example.demo.sala.SalaRepository;
-import com.example.demo.sala.dto.SalaRequestDTO;
-import com.example.demo.sala.dto.SalaResponseDTO;
 import com.example.demo.usuario.Usuario;
 import com.example.demo.usuario.UsuarioRepository;
 import jakarta.persistence.EntityNotFoundException;
@@ -34,7 +32,7 @@ public class ReservaService {
             new IllegalArgumentException("Hora Inicio no valido");
         }
 
-        if(reservaRepository.existsByIdSalaAndFechaAndHoraInicioLessThanAndHoraFinGreaterThan(
+        if(reservaRepository.existsBySalaIdAndFechaReservaAndHoraInicioLessThanAndHoraFinGreaterThan(
                 dto.idSala(), dto.fechaReserva(), dto.horaFin(), dto.horaInicio()
         )) {
             new IllegalArgumentException("Hora ocupado");

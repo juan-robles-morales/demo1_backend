@@ -20,7 +20,7 @@ public class SalaController {
         return ResponseEntity.ok(salaService.getAll());
     }
 
-    @GetMapping("{/id}")
+    @GetMapping("/{id}")
     public ResponseEntity<SalaResponseDTO> getById(@PathVariable long id){
         return ResponseEntity.ok(salaService.getById(id));
     }
@@ -30,12 +30,12 @@ public class SalaController {
         return ResponseEntity.ok(salaService.create(salaRequestDTO));
     }
 
-    @PutMapping("{/id}")
+    @PutMapping("/{id}")
     public ResponseEntity<SalaResponseDTO> update(@PathVariable long id,@RequestBody SalaRequestDTO salaRequestDTO){
         return ResponseEntity.ok(salaService.update(id,salaRequestDTO));
     }
 
-    @DeleteMapping("{/id}")
+    @DeleteMapping("/{id}")
     public void deleteById(@PathVariable long id){
         salaService.delete(id);
     }

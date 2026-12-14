@@ -8,7 +8,7 @@ import java.time.LocalTime;
 
 @Repository
 public interface ReservaRepository extends JpaRepository<Reserva, Long> {
-    boolean existsByIdSalaAndFechaAndHoraInicioLessThanAndHoraFinGreaterThan(
+    boolean existsBySalaIdAndFechaReservaAndHoraInicioLessThanAndHoraFinGreaterThan(
             long id,
             LocalDate fecha,
             //Antes de hora fin

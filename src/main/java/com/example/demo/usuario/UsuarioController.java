@@ -19,7 +19,7 @@ public class UsuarioController {
         return ResponseEntity.ok(usuarioService.getAll());
     }
 
-    @GetMapping("{/id}")
+    @GetMapping("/{id}")
     public ResponseEntity<UsuarioResponseDTO> getById(@PathVariable long id){
         return ResponseEntity.ok(usuarioService.getById(id));
     }
@@ -29,12 +29,12 @@ public class UsuarioController {
         return ResponseEntity.ok(usuarioService.create(usuarioRequestDTO));
     }
 
-    @PutMapping("{/id}")
+    @PutMapping("/{id}")
     public ResponseEntity<UsuarioResponseDTO> update(@PathVariable long id,@RequestBody UsuarioRequestDTO usuarioRequestDTO){
         return ResponseEntity.ok(usuarioService.update(id,usuarioRequestDTO));
     }
 
-    @DeleteMapping("{/id}")
+    @DeleteMapping("/{id}")
     public void deleteById(@PathVariable long id){
         usuarioService.delete(id);
     }
