@@ -27,5 +27,4 @@ public record ReservaRequestDTO (
         @FutureOrPresent(message = "Debe ser futura")
         LocalTime horaFin
 ){
-
 }
